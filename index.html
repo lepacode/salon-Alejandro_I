@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quinta el pacará</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/mediaQueries.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+
+    <script src="cache.js"></script>
+    <script src="main.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="slideshow-container" id="slideshow">
+            <!-- Las imágenes se generarán dinámicamente -->
+        </div>
+
+        <nav class="nav container" id="nav">
+
+            <a href="index.html">
+                <img class="nav__logo" src="assets/vectores/logo.svg" alt="">
+            </a>
+
+            <div class="nav__icons">
+
+                <a href="#nav">
+                    <img class="nav__open" src="assets/vectores/hamburguesa.svg" alt="">
+                </a>
+
+                <a href="#">
+                    <img class="nav__close" src="assets/vectores/cruz.svg" alt="">
+                </a>
+            </div>
+            <ul class="nav__items">
+
+                <li class="nav__links">
+                    <a class="nav__link" href="#nosotros">Nosotros</a>
+                </li>
+
+                <li class="nav__links">
+                    <a class="nav__link" href="#elegirnos">Conócenos</a>
+                </li>
+
+                <li class="nav__links">
+                    <a class="nav__link" href="#testimonios">Testimonios</a>
+                </li>
+                <li class="nav__links">
+                    <a class="nav__link" href="#fotos">Fotos</a>
+                </li>
+                <li class="nav__links">
+                    <a class="nav__link" href="#ubicacion">Ubicacion</a>
+                </li>
+                <li class="nav__links">
+                    <a class="nav__link" href="#mensaje">Contacto</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <div class="titulo__container">
+            <h1 class="header__titulo">Momentos únicos, espacios inolvidables</h1>
+            <h1 class="header__titulo header__subtitulo">Celebrá como lo soñaste</h1>
+        </div>
+
+        <img class="header__arrow" src="assets/vectores/arrow.svg" alt="">
+
+
+    </header>
+
+    <main>
+
+        <section class="about_us" id="nosotros">
+            <article class="about_us__card">
+                <header class="about_us__header">
+                    <span class="about_us__eyebrow">¿QUIENES SOMOS?</span>
+                    <h1 class="about_us__title">Nuestra escencia <br><strong>es nuestra marca</strong></h1>
+                </header>
+
+                <div class="about_us__body">
+                    <p class="about_us__paragraph">
+                        Somos un espacio pensado para celebrar lo que importa. Creemos que los momentos especiales se
+                        construyen con detalles, calidez y una atmósfera que se siente auténtica desde el primer
+                        instante. Por eso diseñamos cada evento con sensibilidad y dedicación, creando un ambiente donde
+                        las emociones fluyen naturalmente y cada celebración se vive, se disfruta y se recuerda.
+                    </p>
+
+                </div>
+            </article>
+
+        </section>
+
+        <section class="why_choose" id="elegirnos">
+            <div class="why_choose__container">
+
+                <header class="why_choose__header">
+                    <h2 class="why_choose__title">Razones para <span class="why_choose__title_strong">Elegir Nuestro
+                            Salón</span></h2>
+                </header>
+
+                <div class="why_choose__grid">
+                    <!-- Tarjeta 1 -->
+                    <div class="why_choose__card">
+                        <div class="why_choose__card_icon_box">01</div>
+                        <h3 class="why_choose__card_title">Experiencia de Élite</h3>
+                        <p class="why_choose__card_description">
+                            Años perfeccionando el arte de la hospitalidad para garantizar que cada segundo sea
+                            memorable.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta 2 -->
+                    <div class="why_choose__card why_choose__card_alt why_choose__card__special">
+                        <div class="why_choose__card_icon_box">02</div>
+                        <h3 class="why_choose__card_title">Diseño Adaptable</h3>
+                        <p class="why_choose__card_description">
+                            Arquitectura versátil que se transforma según la temática y magnitud de tu celebración.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta 3 -->
+                    <div class="why_choose__card">
+                        <div class="why_choose__card_icon_box">03</div>
+                        <h3 class="why_choose__card_title">Catering Exclusivo</h3>
+                        <p class="why_choose__card_description">
+                            Propuestas gastronómicas de autor diseñadas para sorprender a los paladares más exigentes.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta 4 -->
+                    <div class="why_choose__card why_choose__card_alt">
+                        <div class="why_choose__card_icon_box">04</div>
+                        <h3 class="why_choose__card_title">Gestión Integral</h3>
+                        <p class="why_choose__card_description">
+                            Nos ocupamos de la logística completa para que tu única responsabilidad sea disfrutar el
+                            momento.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="testimonios" id="testimonios">
+            <h3 class="muestras__titulo">Testimonios <br><strong class="titulo__strong">Que dicen nuestros
+                    clientes?</strong></h3>
+            <div class="swiper swiper-testimonios">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial_card">
+                            <div class="testimonial_card__content">
+                                <div class="testimonial_card__header">
+                                    <div class="testimonial_card__info">
+                                        <div class="testimonial_card__name">María Rodríguez</div>
+                                        <div class="testimonial_card__role">Boda con Martin Díaz</div>
+                                    </div>
+                                </div>
+                                <p class="testimonial_card__quote">
+                                    La calidad del salón y la organización del evento fue excepcional. Sin dudas volveré
+                                    a elegirlos para futuras celebraciones.
+                                </p>
+                            </div>
+                            <div class="testimonial_card__footer">
+                                <div class="testimonial_card__rating_label">Calificación</div>
+                                <div class="testimonial_card__rating">
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial_card">
+                            <div class="testimonial_card__content">
+                                <div class="testimonial_card__header">
+                                    <div class="testimonial_card__info">
+                                        <div class="testimonial_card__name">Juan López</div>
+                                        <div class="testimonial_card__role">Papá de Sofia</div>
+                                    </div>
+                                </div>
+                                <p class="testimonial_card__quote">
+                                    Atención personalizada y un resultado increíble. Cada detalle estuvo perfecto.
+                                    Recomiendo ampliamente este salón.
+                                </p>
+                            </div>
+                            <div class="testimonial_card__footer">
+                                <div class="testimonial_card__rating_label">Calificación</div>
+                                <div class="testimonial_card__rating">
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial_card">
+                            <div class="testimonial_card__content">
+                                <div class="testimonial_card__header">
+                                    <div class="testimonial_card__info">
+                                        <div class="testimonial_card__name">Ana García</div>
+                                        <div class="testimonial_card__role">Mamá de Solana </div>
+                                    </div>
+                                </div>
+                                <p class="testimonial_card__quote">
+                                    Excelente servicio, superó todas mis expectativas. El equipo es muy profesional y se
+                                    nota el compromiso con la calidad.
+                                </p>
+                            </div>
+                            <div class="testimonial_card__footer">
+                                <div class="testimonial_card__rating_label">Calificación</div>
+                                <div class="testimonial_card__rating">
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial_card">
+                            <div class="testimonial_card__content">
+                                <div class="testimonial_card__header">
+                                    <div class="testimonial_card__info">
+                                        <div class="testimonial_card__name">Graciela Nuñez</div>
+                                        <div class="testimonial_card__role">Fiesta de Egresados</div>
+                                    </div>
+                                </div>
+                                <p class="testimonial_card__quote">
+                                    El evento salió perfecto. La ambientación, el sonido y la atención fueron de primer
+                                    nivel. Todos los invitados quedaron fascinados.
+                                </p>
+                            </div>
+                            <div class="testimonial_card__footer">
+                                <div class="testimonial_card__rating_label">Calificación</div>
+                                <div class="testimonial_card__rating">
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 5 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial_card">
+                            <div class="testimonial_card__content">
+                                <div class="testimonial_card__header">
+                                    <div class="testimonial_card__info">
+                                        <div class="testimonial_card__name">Luis Ponce</div>
+                                        <div class="testimonial_card__role">Mi fiesta de 18 años</div>
+                                    </div>
+                                </div>
+                                <p class="testimonial_card__quote">
+                                    Un salón hermoso, súper cómodo y con un staff que te acompaña en todo. Hicieron que
+                                    nuestra noche fuera inolvidable.
+                                </p>
+                            </div>
+                            <div class="testimonial_card__footer">
+                                <div class="testimonial_card__rating_label">Calificación</div>
+                                <div class="testimonial_card__rating">
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 6 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial_card">
+                            <div class="testimonial_card__content">
+                                <div class="testimonial_card__header">
+                                    <div class="testimonial_card__info">
+                                        <div class="testimonial_card__name">Noelia Fuenzalida</div>
+                                        <div class="testimonial_card__role">Quinceañera</div>
+                                    </div>
+                                </div>
+                                <p class="testimonial_card__quote">
+                                    Desde la primera reunión hasta el último minuto del evento, el trato fue impecable.
+                                    Se encargaron de todo para que disfrutáramos sin preocupaciones.
+                                </p>
+                            </div>
+                            <div class="testimonial_card__footer">
+                                <div class="testimonial_card__rating_label">Calificación</div>
+                                <div class="testimonial_card__rating">
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 7 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial_card">
+                            <div class="testimonial_card__content">
+                                <div class="testimonial_card__header">
+                                    <div class="testimonial_card__info">
+                                        <div class="testimonial_card__name">Tomasa Aguirre</div>
+                                        <div class="testimonial_card__role">Mis 70 años</div>
+                                    </div>
+                                </div>
+                                <p class="testimonial_card__quote">
+                                    La fiesta de mi hija fue mágica. La iluminación, la decoración y el ambiente
+                                    hicieron que todo fuera especial. Gracias por tanto profesionalismo.
+                                </p>
+                            </div>
+                            <div class="testimonial_card__footer">
+                                <div class="testimonial_card__rating_label">Calificación</div>
+                                <div class="testimonial_card__rating">
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 8 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial_card">
+                            <div class="testimonial_card__content">
+                                <div class="testimonial_card__header">
+                                    <div class="testimonial_card__info">
+                                        <div class="testimonial_card__name">Raúl Córdoba</div>
+                                        <div class="testimonial_card__role">Fiesta de recibida</div>
+                                    </div>
+                                </div>
+                                <p class="testimonial_card__quote">
+                                    Excelente relación precio-calidad. Todo salió tal como lo prometieron y más. Sin
+                                    duda, uno de los mejores salones para cualquier tipo de evento.
+                                </p>
+                            </div>
+                            <div class="testimonial_card__footer">
+                                <div class="testimonial_card__rating_label">Calificación</div>
+                                <div class="testimonial_card__rating">
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                    <span class="testimonial_card__star">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <section class="fotos" id="fotos">
+
+            <h3 class="muestras__titulo">Galería de Fotos</h3>
+
+
+            <div class="fotos__container">
+                <a data-fancybox="gallery" href="assets/imagenes/galeria/uno.webp">
+                    <img class="fotos__img" src="assets/imagenes/galeria/uno.webp" alt="">
+                </a>
+                <a data-fancybox="gallery" href="assets/imagenes/galeria/dos.webp">
+                    <img class="fotos__img" src="assets/imagenes/galeria/dos.webp" alt="">
+                </a>
+                <a data-fancybox="gallery" href="assets/imagenes/galeria/tres.webp">
+                    <img class="fotos__img" src="assets/imagenes/galeria/tres.webp" alt="">
+                </a>
+                <a data-fancybox="gallery" href="assets/imagenes/galeria/cuatro.webp">
+                    <img class="fotos__img" src="assets/imagenes/galeria/cuatro.webp" alt="">
+                </a>
+                <a data-fancybox="gallery" href="assets/imagenes/galeria/cinco.webp">
+                    <img class="fotos__img" src="assets/imagenes/galeria/cinco.webp" alt="">
+                </a>
+                <a data-fancybox="gallery" href="assets/imagenes/galeria/seis.webp">
+                    <img class="fotos__img" src="assets/imagenes/galeria/seis.webp" alt="">
+                </a>
+                <a data-fancybox="gallery" href="assets/imagenes/galeria/siete.webp">
+                    <img class="fotos__img" src="assets/imagenes/galeria/siete.webp" alt="">
+                </a>
+                <a data-fancybox="gallery" href="assets/imagenes/galeria/ocho.webp">
+                    <img class="fotos__img" src="assets/imagenes/galeria/ocho.webp" alt="">
+                </a>
+                <a data-fancybox="gallery" href="assets/imagenes/galeria/nueve.webp">
+                    <img class="fotos__img" src="assets/imagenes/galeria/nueve.webp" alt="">
+                </a>
+                <a data-fancybox="gallery" href="assets/imagenes/galeria/diez.webp">
+                    <img class="fotos__img" src="assets/imagenes/galeria/diez.webp" alt="">
+                </a>
+
+            </div>
+
+
+        </section>
+
+        <section class="oferta">
+            <img src="assets/imagenes/iconoPrecio.webp" alt="Icono de precio" class="oferta__icono" />
+            <h2 class="oferta__titulo">TARJETA CONGELADA</h2>
+            <p class="oferta__texto">
+                Pagás hoy y congelás el precio de tu evento.<br />
+                Elegí la fecha más adelante y celebrá con total tranquilidad, sin aumentos ni sorpresas.
+            </p>
+
+            <p class="oferta__aviso">Esta oferta termina en...</p>
+
+
+            <div class="temporizador" id="temporizador">
+                <div class="temporizador__item">
+                    <span class="temporizador__label">DÍAS</span>
+                    <span class="temporizador__valor" id="dias">08</span>
+                </div>
+                <div class="temporizador__item">
+                    <span class="temporizador__label">HORAS</span>
+                    <span class="temporizador__valor" id="horas">00</span>
+                </div>
+                <div class="temporizador__item">
+                    <span class="temporizador__label">MIN</span>
+                    <span class="temporizador__valor" id="minutos">00</span>
+                </div>
+                <div class="temporizador__item">
+                    <span class="temporizador__label">SEG</span>
+                    <span class="temporizador__valor" id="segundos">00</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="mapa" id="ubicacion">
+            <h3 class="mapa__titulo">¿Dónde estamos?</h3>
+
+            <iframe class="mapa__ubi"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d594.4119636044588!2d-65.24281492514953!3d-26.76203184897372!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x942267808462f1c3%3A0xa8530257aae433e5!2sQuinta%20El%20Pacar%C3%A1%20(3)!5e0!3m2!1ses-419!2sar!4v1766945373800!5m2!1ses-419!2sar"
+                style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+            <a class="boton__ubicacion" href="https://maps.app.goo.gl/zQhYRbbgmMLqk1Wf6">Ver Ubicacion</a>
+
+        </section>
+
+        <section class="contacto" id="mensaje">
+            <article class="left">
+                <h4 class="left__title">Contactanos</h4>
+                <h5 class="left__subtitle">Te responderemos a la brevedad</h5>
+                <div class="left_inputs">
+                    <input class="inputs__left" type="text" placeholder="escribe aqui tu nombre" id="nombreInput"
+                        required>
+                    <textarea class="input__textarea inputs__left" name="" id="mensajeTextarea"
+                        placeholder="escribe aqui tu mensaje" required></textarea>
+                    <button class="input__submit" onclick="abrirWhatsApp()">Enviar consulta</button>
+                </div>
+                <div id="mensajeErrorContacto" style="display:none;"></div>
+            </article>
+            <article class="right">
+                <img class="right__logo" src="assets/vectores/logo.svg" alt="">
+                <p class="right__paragraph">Convertimos momentos, en recuerdos inolvidables</p>
+            </article>
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <div class="footer__content">
+            <img class="footer__logo" src="assets/vectores/logo.svg" alt="">
+            <div class="footer__social">
+                <h5 class="footer__redes">Siguenos</h5>
+                <div class="social__icons">
+                    <!-- <img class="social__icon" src="assets/vectores/face.svg" alt=""> -->
+                    <a
+                        href="https://www.instagram.com/quintapacaraok?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">
+                        <img class="social__icon" src="assets/vectores/insta.svg" alt="">
+                    </a>
+                    <a href="https://www.facebook.com/quinta.pacara/?locale=es_LA">
+                        <img class="social__icon" src="assets/vectores/facebook_redondo.svg" alt="">
+                    </a>
+
+                    <!-- <img class="social__icon" src="assets/vectores/twit.svg" alt=""> -->
+
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__copy">
+            <h6 class="footer__copyParagraph">
+                © 2026 QUINTA "EL PACARÁ" <br> | Todos los derechos reservados. |
+                <br><br>
+                Creamos momentos inolvidables con elegancia y distinción. Contáctanos y haz de tu evento una experiencia
+                única.
+            </h6>
+        </div>
+
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
